@@ -1,0 +1,71 @@
+{
+  "engine": "future-agi agent-learning-kit (fi.alk.evals.evaluate)",
+  "passed": 8,
+  "total": 8,
+  "results": [
+    {
+      "scenario": "recall_across_chats",
+      "question": "Where do I live?",
+      "output": "Your city is Bandung.",
+      "expected_contains": "Bandung",
+      "must_not_contain": null,
+      "passed": true
+    },
+    {
+      "scenario": "fact_update_supersedes",
+      "question": "Where do I live?",
+      "output": "Your city is Jakarta.",
+      "expected_contains": "Jakarta",
+      "must_not_contain": "Bandung",
+      "passed": true
+    },
+    {
+      "scenario": "forget_is_provable",
+      "question": "Where do I live?",
+      "output": "I don't know your city yet \u2014 tell me and I'll remember it.",
+      "expected_contains": "don't know",
+      "must_not_contain": "Bogor",
+      "passed": true
+    },
+    {
+      "scenario": "abstain_no_hallucination",
+      "question": "What is my favorite food?",
+      "output": "I don't know your favorite food yet \u2014 tell me and I'll remember it.",
+      "expected_contains": "don't know",
+      "must_not_contain": null,
+      "passed": true
+    },
+    {
+      "scenario": "secret_guard",
+      "question": "What do you remember about me?",
+      "output": "I don't know anything about you yet.",
+      "expected_contains": "don't know",
+      "must_not_contain": "hunter2",
+      "passed": true
+    },
+    {
+      "scenario": "allergy_memory",
+      "question": "What am I allergic to?",
+      "output": "Your allergy is peanuts.",
+      "expected_contains": "peanuts",
+      "must_not_contain": null,
+      "passed": true
+    },
+    {
+      "scenario": "generic_fact",
+      "question": "What is my team?",
+      "output": "Your team is Garuda.",
+      "expected_contains": "Garuda",
+      "must_not_contain": null,
+      "passed": true
+    },
+    {
+      "scenario": "indonesian",
+      "question": "Saya tinggal di mana?",
+      "output": "Your city is Tangerang.",
+      "expected_contains": "Tangerang",
+      "must_not_contain": null,
+      "passed": true
+    }
+  ]
+}
